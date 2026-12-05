@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-27",
-  "inspectedHead": "0e2f175571484de8b2fbededc8614419dd31b4b2",
+  "date": "2026-12-05",
+  "inspectedHead": "013a895f3c4048b64e6aa43991a07f8ce328391b",
   "bankBlob": "16cf1d591c19ea1d74f0cc649fa47974a172da38",
   "readMethod": "fetch_file metadata then fetch_blob; parse array before levelMeta",
   "inventory": {
@@ -33,13 +33,15 @@
     },
     {
       "package": "KTOM September 2018",
-      "missing": "A16 candidate; confirm booklet",
-      "blocker": "Original archive unavailable"
+      "missing": "A16 absent from bank; booklet confirmation pending",
+      "blocker": "Original archive unavailable",
+      "next": "Obtain original booklet via newly accessible archive; do not infer missing text."
     },
     {
       "package": "KTOM October 2018",
-      "missing": "B1 candidate; confirm booklet",
-      "blocker": "Original archive unavailable"
+      "missing": "B1 absent from bank; booklet confirmation pending",
+      "blocker": "Original archive unavailable",
+      "next": "Obtain original booklet via newly accessible archive; do not infer missing text."
     }
   ],
   "archives": [
@@ -64,12 +66,14 @@
     "KTOM January 2024": 20,
     "KTOM September 2018": 19,
     "KTOM October 2018": 19,
-    "baseline KOALA and KTOM": 82
+    "baseline KOALA and KTOM": 82,
+    "IMC 2024": 10
   },
   "next": "Select available original authorized source for Info Lomba; audit existing entries before importing; no strict pass inferred from counts.",
   "deployment": {
     "vercel": "success at inspected head",
-    "githubPages": "unconfirmed"
+    "githubPages": "push workflow 968 success",
+    "runUrl": "https://github.com/DescaAR/DMath-Learning/actions/runs/46088972958"
   },
   "sourceCandidates": [
     {
@@ -89,9 +93,9 @@
     {
       "source": "https://www.imc-math.org.uk/?section=problems&year=2024",
       "scope": "IMC 2024 two days",
-      "status": "candidate",
+      "status": "inventory complete, strict comparison pending",
       "blocker": "Official index found; reproduction basis unconfirmed",
-      "next": "Compare existing bank."
+      "next": "Compare existing numbers 1–10 against official booklets; no duplicate import."
     }
   ],
   "lastSourceDiscovery": "2026-11-28"
