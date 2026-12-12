@@ -1,20 +1,22 @@
 {
-  "date": "2026-12-05",
-  "inspectedHead": "013a895f3c4048b64e6aa43991a07f8ce328391b",
-  "bankBlob": "16cf1d591c19ea1d74f0cc649fa47974a172da38",
-  "readMethod": "fetch_file metadata then fetch_blob; parse array before levelMeta",
+  "date": "2026-12-12",
+  "inspectedHead": "7947584ed944fb5516bde1a946195a45dbc81d68",
+  "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+  "readMethod": "Read bank and original PDFs in the three supplied ZIPs. Compared the LMNas booklet with the organizer-hosted PDF. Checked 60 built question pages in Chromium.",
   "inventory": {
     "SD": 68,
-    "SMP": 113,
-    "SMA": 455,
+    "SMP": 133,
+    "SMA": 457,
     "Kuliah": 603,
-    "total": 1239
+    "total": 1261,
+    "proposed": 36
   },
   "auditStatuses": {
+    "exact_verified": 80,
     "original": 36,
+    "pending_comparison": 915,
     "wording_differs": 266,
-    "pending_comparison": 953,
-    "exact_verified": 20
+    "strictPassed": 60
   },
   "deferred": [
     {
@@ -24,56 +26,88 @@
         4,
         18
       ],
-      "missing": "All other numbers pending confirmation of original booklet length",
+      "missing": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20
+      ],
       "sources": [
         "https://www.folderosn.com/2025/01/soal-osn-matematika-sd-2024-tingkat-provinsi.html"
       ],
-      "blocker": "Original complete booklet and figures not confirmed; source URL from existing entries, not newly inspected",
-      "next": "Revisit only with new source"
+      "blocker": "A 20-question candidate is already recorded in competition-package-progress.json. Authenticity and figure match remain deferred.",
+      "next": "Compare with an authenticated original when available."
     },
     {
-      "package": "KTOM September 2018",
-      "missing": "A16 absent from bank; booklet confirmation pending",
-      "blocker": "Original archive unavailable",
-      "next": "Obtain original booklet via newly accessible archive; do not infer missing text."
+      "package": "ONMIPA 2026 Nasional and Wilayah",
+      "missing": "Full original packets",
+      "sources": [
+        "University Challange/Soal ONMIPA Day 1 (1).pdf",
+        "University Challange/Soal ONMIPA Day 2.pdf",
+        "University Challange/Soal Wilayah 2026 - Day 1.pdf"
+      ],
+      "blocker": "Candidate copies are attributed to individual transcribers; no original organizer booklet compared.",
+      "next": "Verify against the organizer booklet before registering exact wording."
     },
     {
-      "package": "KTOM October 2018",
-      "missing": "B1 absent from bank; booklet confirmation pending",
-      "blocker": "Original archive unavailable",
-      "next": "Obtain original booklet via newly accessible archive; do not infer missing text."
+      "package": "UMC UNDIP for SD and SMP",
+      "missing": "Both levels",
+      "sources": [
+        "UMC/Final Round_UNDIP 2022.pdf"
+      ],
+      "blocker": "The supplied ZIP contains a single three-question final with solutions written by an individual. No SD or SMP packet is identified in the UMC folder.",
+      "next": "Use an actual SD or SMP organizer booklet when a source appears."
     }
   ],
   "archives": [
     {
       "name": "KTOM-20261125T120601Z-1-001.zip",
-      "status": "Project raw-byte materialization denied",
-      "next": "Use newly accessible original archive; do not retry unchanged access"
+      "status": "Read all 14 PDFs for identification",
+      "processed": "Two September/October booklets, both gaps filled; 38 previously transcribed problems rechecked.",
+      "excluded": "Four simulations (April and May 2023, February and March 2024) and one 2023 result printout.",
+      "next": "The other seven competition booklets are present in the bank. Compare text and pages for other KTOM editions, prioritizing November 2018 and January 2024."
     },
     {
       "name": "University Challange-20261125T125059Z-1-001.zip",
-      "status": "Project raw-byte materialization denied",
-      "next": "Use newly accessible original archive; do not retry unchanged access"
+      "status": "Opened and inventoried 320 files",
+      "processed": "Identified the three ONMIPA 2026 transcriptions for the deferred queue.",
+      "next": "Open complete organizer booklets from the remaining archive, including active Info Lomba competitions. Keep simulations and solution-only material out."
     },
     {
       "name": "drive-download-20261125T125531Z-1-001.zip",
-      "status": "Project raw-byte materialization denied",
-      "next": "Use newly accessible original archive; do not retry unchanged access"
+      "status": "Opened and inventoried 225 files",
+      "processed": "LMNas 34 SMP semifinal compared with the organizer PDF. Inspected the single UMC 2022 final reference.",
+      "next": "Review organizer copies in the remaining LMNas SMP/SMA, OSK/OSP/OSN and other competition folders."
     }
   ],
   "existingPackages": {
     "KTOM November 2018": 20,
     "KTOM January 2024": 20,
-    "KTOM September 2018": 19,
-    "KTOM October 2018": 19,
+    "KTOM September 2018": 20,
+    "KTOM October 2018": 20,
     "baseline KOALA and KTOM": 82,
-    "IMC 2024": 10
+    "IMC 2024": 10,
+    "LMNas 34 SMP Semifinal": 20
   },
-  "next": "Select available original authorized source for Info Lomba; audit existing entries before importing; no strict pass inferred from counts.",
+  "next": "Continue from the organizer PDFs of LMNas and the remaining KTOM contests. Prioritize genuine SD/SMP UMC packets and the ONMIPA originals when new sources appear.",
   "deployment": {
-    "vercel": "success at inspected head",
-    "githubPages": "push workflow 968 success",
-    "runUrl": "https://github.com/DescaAR/DMath-Learning/actions/runs/46088972958"
+    "verifiedHead": "7947584ed944fb5516bde1a946195a45dbc81d68",
+    "githubPages": "success for inspected head",
+    "runUrl": "https://github.com/DescaAR/DMath-Learning/actions/runs/47505753013",
+    "localBuild": "Passed static export and Chromium check for this batch."
   },
   "sourceCandidates": [
     {
@@ -98,5 +132,5 @@
       "next": "Compare existing numbers 1–10 against official booklets; no duplicate import."
     }
   ],
-  "lastSourceDiscovery": "2026-11-28"
+  "lastSourceDiscovery": "2026-12-12"
 }

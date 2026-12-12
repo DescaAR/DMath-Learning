@@ -34,15 +34,17 @@ export function splitSubquestions(prompt: string) {
    const before=masked.slice(0,offset);
    // Inline enumeration starts at a sentence/condition boundary. In
    // particular, "barisan (1)" and "equation (2)" are references, not items.
-   const lineStart=/(?:^|\n)[ \t]*$/.test(before);
-   const boundary=lineStart||/[.:;!?]\s*$/.test(before)||/~\s*$/.test(before);
+   const indentation=/(?:^|\n)([ \t]*)$/.exec(before)?.[1].length;
+   const boundary=indentation!==undefined||/[.:;!?]\s*$/.test(before)||/~\s*$/.test(before);
    if(!labels.includes(label)||(!lineOnly&&!boundary))return [];
-   return [{marker,label,offset,end:offset+marker.length}];
+   return [{marker,label,offset,end:offset+marker.length,indentation}];
   });
-  if(markers.length<2||markers.some((m,i)=>m.label!==labels[i]))return [];
-  const parts=markers.map((m,i)=>({label:m.label,marker:m.marker,text:prompt.slice(m.end,markers[i+1]?.offset??prompt.length).trim()}));
+  const outerIndentation=Math.min(...markers.map(m=>m.indentation??Infinity));
+  const outerMarkers=markers.filter(m=>m.indentation===undefined||m.indentation===outerIndentation);
+  if(outerMarkers.length<2||outerMarkers.some((m,i)=>m.label!==labels[i]))return [];
+  const parts=outerMarkers.map((m,i)=>({label:m.label,marker:m.marker,text:prompt.slice(m.end,outerMarkers[i+1]?.offset??prompt.length).trim()}));
   if(parts.some(p=>!p.text))return [];
-  return [{intro:prompt.slice(0,markers[0].offset).trim(),parts,offset:markers[0].offset}];
+  return [{intro:prompt.slice(0,outerMarkers[0].offset).trim(),parts,offset:outerMarkers[0].offset}];
  });
  if(!lists.length)return null;
  const {intro,parts}=lists.sort((a,b)=>a.offset-b.offset||b.parts.length-a.parts.length)[0];

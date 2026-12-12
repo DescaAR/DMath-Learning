@@ -2201,6 +2201,346 @@ export const competitionProblems: CompetitionProblem[] = [
     }
   },
   {
+    "id": "lmnas-ugm-smp-2023-semifinal-01",
+    "level": "SMP",
+    "topic": "Teori Bilangan",
+    "difficulty": 3,
+    "title": "Jumlah digit dari hasil kali",
+    "prompt": "Misalkan $N$ adalah suatu bilangan asli dengan\n\n$$N=\\underbrace{22\\ldots 22}_{34\\text{ digit}}\\times\\underbrace{33\\ldots 33}_{34\\text{ digit}}.$$\n\nJumlahan dari digit-digit $3N$ adalah . . .",
+    "source": {
+      "kind": "competition",
+      "label": "LMNas 34 UGM 2023 — SMP, Semifinal, Bagian I, Nomor 1",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "stage": "LMNas UGM Semifinal",
+      "number": "Nomor 1",
+      "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf"
+    }
+  },
+  {
+    "id": "lmnas-ugm-smp-2023-semifinal-02",
+    "level": "SMP",
+    "topic": "Aljabar",
+    "difficulty": 3,
+    "title": "Minimum pada sistem persamaan",
+    "prompt": "Misalkan $(x,y,z)$ adalah tripel bilangan asli yang memenuhi sistem persamaan berikut:\n\n$$\\begin{cases}x+2y+3z=1000,\\\\2x+3y+4z=1750.\\end{cases}$$\n\nNilai minimum dari $3x+2y-3z$ adalah . . .",
+    "source": {
+      "kind": "competition",
+      "label": "LMNas 34 UGM 2023 — SMP, Semifinal, Bagian I, Nomor 2",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "stage": "LMNas UGM Semifinal",
+      "number": "Nomor 2",
+      "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf"
+    }
+  },
+  {
+    "id": "lmnas-ugm-smp-2023-semifinal-03",
+    "level": "SMP",
+    "topic": "Kombinatorika",
+    "difficulty": 3,
+    "title": "Susunan huruf dengan satu cacah genap",
+    "prompt": "Banyak cara menyusun 6 huruf dari huruf ’a’, ’i’, dan ’h’ (boleh tidak menggunakan huruf tertentu) dengan huruf ’h’ ada sebanyak genap buah (sebanyak 0 termasuk genap) adalah . . .",
+    "source": {
+      "kind": "competition",
+      "label": "LMNas 34 UGM 2023 — SMP, Semifinal, Bagian I, Nomor 3",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "stage": "LMNas UGM Semifinal",
+      "number": "Nomor 3",
+      "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf"
+    }
+  },
+  {
+    "id": "lmnas-ugm-smp-2023-semifinal-04",
+    "level": "SMP",
+    "topic": "Geometri",
+    "difficulty": 3,
+    "title": "Segitiga yang sisi-sisinya adalah median",
+    "prompt": "Diberikan segitiga $ABC$ yang mempunyai luas 36 satuan luas dan panjang masing-masing garis beratnya adalah $m_a,m_b,$ dan $m_c$. Kemudian, dibentuk segitiga baru yang panjang sisi-sisinya adalah $m_a,m_b,$ dan $m_c$. Luas segitiga baru tersebut adalah . . .",
+    "source": {
+      "kind": "competition",
+      "label": "LMNas 34 UGM 2023 — SMP, Semifinal, Bagian I, Nomor 4",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "stage": "LMNas UGM Semifinal",
+      "number": "Nomor 4",
+      "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf"
+    }
+  },
+  {
+    "id": "lmnas-ugm-smp-2023-semifinal-05",
+    "level": "SMP",
+    "topic": "Geometri",
+    "difficulty": 3,
+    "title": "Luas daerah di bawah kurva akar",
+    "prompt": "Diketahui luas daerah yang dibatasi oleh kurva $y=\\sqrt{-(x-12)(x-34)}$ dan sumbu-$X$ dapat dinyatakan sebagai $\\frac{p}{q}\\pi$ untuk suatu bilangan asli $p$ dan $q$ yang relatif prima. Nilai dari $p+q$ adalah . . .",
+    "source": {
+      "kind": "competition",
+      "label": "LMNas 34 UGM 2023 — SMP, Semifinal, Bagian I, Nomor 5",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "stage": "LMNas UGM Semifinal",
+      "number": "Nomor 5",
+      "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf"
+    }
+  },
+  {
+    "id": "lmnas-ugm-smp-2023-semifinal-06",
+    "level": "SMP",
+    "topic": "Teori Bilangan",
+    "difficulty": 3,
+    "title": "Akar kubik dan penghapusan digit",
+    "prompt": "Diberikan bilangan asli $n$ dengan sifat akar kubiknya bisa diperoleh dengan menghilangkan tiga digit terakhir dari $n$. Jumlah semua nilai $n$ yang mungkin adalah . . .",
+    "source": {
+      "kind": "competition",
+      "label": "LMNas 34 UGM 2023 — SMP, Semifinal, Bagian I, Nomor 6",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "stage": "LMNas UGM Semifinal",
+      "number": "Nomor 6",
+      "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf"
+    }
+  },
+  {
+    "id": "lmnas-ugm-smp-2023-semifinal-07",
+    "level": "SMP",
+    "topic": "Kombinatorika",
+    "difficulty": 3,
+    "title": "Irisan dua himpunan bagian",
+    "prompt": "Banyak cara memilih dua himpunan bagian berbeda dari himpunan $\\{A,B,C,D,E\\}$ yang irisannya memuat tepat satu elemen adalah . . .",
+    "source": {
+      "kind": "competition",
+      "label": "LMNas 34 UGM 2023 — SMP, Semifinal, Bagian I, Nomor 7",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "stage": "LMNas UGM Semifinal",
+      "number": "Nomor 7",
+      "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf"
+    }
+  },
+  {
+    "id": "lmnas-ugm-smp-2023-semifinal-08",
+    "level": "SMP",
+    "topic": "Geometri",
+    "difficulty": 4,
+    "title": "Luas segitiga dari jarak titik interior",
+    "prompt": "Diberikan segitiga sama sisi $ABC$ dan titik $P$ merupakan titik di dalam segitiga $ABC$ sedemikian sehingga $AP=12$, $BP=5$, dan $CP=13$. Luas segitiga $ABC$ dapat dinyatakan dalam $a+\\frac{b}{c}\\sqrt{d}$ untuk suatu bilangan asli $a,b,c,$ dan $d$ dengan $b$ dan $c$ relatif prima dan $d$ bebas kuadrat. Nilai dari $a+b+c+d$ adalah . . .",
+    "source": {
+      "kind": "competition",
+      "label": "LMNas 34 UGM 2023 — SMP, Semifinal, Bagian I, Nomor 8",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "stage": "LMNas UGM Semifinal",
+      "number": "Nomor 8",
+      "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf"
+    }
+  },
+  {
+    "id": "lmnas-ugm-smp-2023-semifinal-09",
+    "level": "SMP",
+    "topic": "Aljabar",
+    "difficulty": 4,
+    "title": "Fungsi rekursif pada interval real",
+    "prompt": "Diberikan fungsi $f$ yang memetakan bilangan riil yang lebih dari 1 ke bilangan riil non-negatif dengan definisi\n\n$$f(x)=\\begin{cases}1-|2x-3|,&1<x\\leq 2,\\\\2f\\left(\\frac{x}{2}\\right),&x>2.\\end{cases}$$\n\nNilai terkecil $x$ yang memenuhi $f(x)=f(2023)$ adalah . . .",
+    "source": {
+      "kind": "competition",
+      "label": "LMNas 34 UGM 2023 — SMP, Semifinal, Bagian II, Nomor 9",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "stage": "LMNas UGM Semifinal",
+      "number": "Nomor 9",
+      "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf"
+    }
+  },
+  {
+    "id": "lmnas-ugm-smp-2023-semifinal-10",
+    "level": "SMP",
+    "topic": "Teori Bilangan",
+    "difficulty": 3,
+    "title": "Kelipatan dalam persamaan kongruensi",
+    "prompt": "Diketahui $a$ adalah bilangan bulat non-positif terbesar yang mengakibatkan $43a+460$ merupakan kelipatan 2023. Nilai dari $-a$ adalah . . .",
+    "source": {
+      "kind": "competition",
+      "label": "LMNas 34 UGM 2023 — SMP, Semifinal, Bagian II, Nomor 10",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "stage": "LMNas UGM Semifinal",
+      "number": "Nomor 10",
+      "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf"
+    }
+  },
+  {
+    "id": "lmnas-ugm-smp-2023-semifinal-11",
+    "level": "SMP",
+    "topic": "Kombinatorika",
+    "difficulty": 4,
+    "title": "Barisan geometri empat suku",
+    "prompt": "Banyak cara memilih 4 bilangan berbeda dari himpunan $S=\\{1,2,3,\\ldots 1000\\}$ dengan syarat keempat bilangan tersebut membentuk barisan geometri dengan rasio bilangan bulat positif adalah . . .",
+    "source": {
+      "kind": "competition",
+      "label": "LMNas 34 UGM 2023 — SMP, Semifinal, Bagian II, Nomor 11",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "stage": "LMNas UGM Semifinal",
+      "number": "Nomor 11",
+      "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf"
+    }
+  },
+  {
+    "id": "lmnas-ugm-smp-2023-semifinal-12",
+    "level": "SMP",
+    "topic": "Geometri",
+    "difficulty": 4,
+    "title": "Panjang ruas antara titik potong",
+    "prompt": "Diberikan segitiga siku-siku $ABC$ siku - siku di $C$ dengan $AB=10$ dan $AC=8$. Titik $P$ berada pada segmen $BC$ dan titik $Q$ berada pada segmen $AC$ dengan sifat $CP=CQ=2$. Garis $AP$ dan $BQ$ berpotongan di titik $R$. Garis $CR$ berpotongan dengan garis $PQ$ dan $AB$ berturut - turut di $T$ dan $S$. Diketahui $TS=\\frac{p}{q}\\sqrt{r}$ dengan $p$ dan $q$ bilangan asli yang relatif prima dan $r$ bilangan asli bebas kuadrat. Nilai dari $p+q+r$ adalah . . .",
+    "source": {
+      "kind": "competition",
+      "label": "LMNas 34 UGM 2023 — SMP, Semifinal, Bagian II, Nomor 12",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "stage": "LMNas UGM Semifinal",
+      "number": "Nomor 12",
+      "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf"
+    }
+  },
+  {
+    "id": "lmnas-ugm-smp-2023-semifinal-13",
+    "level": "SMP",
+    "topic": "Aljabar",
+    "difficulty": 4,
+    "title": "Titik tetap komposisi fungsi akar",
+    "prompt": "Diberikan fungsi $f$ dengan definisi\n\n$$f(x)=\\sqrt{2023+12\\sqrt{2023-12x}}$$\n\nuntuk setiap bilangan riil $x$ yang memenuhi. Diketahui bahwa persamaan $x=f(f(f(x)))$ memiliki solusi $x=\\sqrt{p}+q$ untuk suatu bilangan asli $p$ dan bilangan asli bebas kuadrat $q$. Nilai dari $p+q$ adalah . . .",
+    "source": {
+      "kind": "competition",
+      "label": "LMNas 34 UGM 2023 — SMP, Semifinal, Bagian II, Nomor 13",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "stage": "LMNas UGM Semifinal",
+      "number": "Nomor 13",
+      "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf"
+    }
+  },
+  {
+    "id": "lmnas-ugm-smp-2023-semifinal-14",
+    "level": "SMP",
+    "topic": "Teori Bilangan",
+    "difficulty": 4,
+    "title": "Batas selisih dua kuadrat",
+    "prompt": "Banyak pasangan bilangan bulat positif $(a,b)$ yang memenuhi\n\n$$4b+7\\leq a^2-b^2\\leq 5b+16$$\n\nadalah . . .",
+    "source": {
+      "kind": "competition",
+      "label": "LMNas 34 UGM 2023 — SMP, Semifinal, Bagian II, Nomor 14",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "stage": "LMNas UGM Semifinal",
+      "number": "Nomor 14",
+      "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf"
+    }
+  },
+  {
+    "id": "lmnas-ugm-smp-2023-semifinal-15",
+    "level": "SMP",
+    "topic": "Kombinatorika",
+    "difficulty": 4,
+    "title": "Ukuran kelompok dengan insidensi tetap",
+    "prompt": "Diketahui bahwa sebanyak 2023 mahasiswa dapat dikelompokkan ke dalam 34 kelompok dengan ketentuan sebagai berikut\n\n∗ setiap kelompok memuat $x$ mahasiswa;\n∗ setiap mahasiswa termuat di tepat $y$ kelompok; dan\n∗ setiap pasangan mahasiswa termuat di tepat $z$ kelompok\n\nuntuk suatu bilangan asli $x,y,z$. Nilai minimum dari $x$ adalah . . .",
+    "source": {
+      "kind": "competition",
+      "label": "LMNas 34 UGM 2023 — SMP, Semifinal, Bagian II, Nomor 15",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "stage": "LMNas UGM Semifinal",
+      "number": "Nomor 15",
+      "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf"
+    }
+  },
+  {
+    "id": "lmnas-ugm-smp-2023-semifinal-16",
+    "level": "SMP",
+    "topic": "Peluang",
+    "difficulty": 5,
+    "title": "Peluang segi banyak memuat titik asal",
+    "prompt": "Misalkan $\\Gamma$ adalah lingkaran satuan yang berpusat di titik asal. Diketahui bahwa peluang suatu segi-2023 yang berada di dalam $\\Gamma$ memuat titik asal dapat dinyatakan sebagai $\\frac{p}{q}\\sqrt{r}$ dengan $p$ dan $q$ bilangan asli yang relatif prima dan $r$ bilangan asli bebas kuadrat. Dua digit terakhir dari $p+q+r$ adalah . . .",
+    "source": {
+      "kind": "competition",
+      "label": "LMNas 34 UGM 2023 — SMP, Semifinal, Bagian II, Nomor 16",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "stage": "LMNas UGM Semifinal",
+      "number": "Nomor 16",
+      "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf"
+    }
+  },
+  {
+    "id": "lmnas-ugm-smp-2023-semifinal-17",
+    "level": "SMP",
+    "topic": "Geometri",
+    "difficulty": 4,
+    "title": "Sisi terpanjang dari jari-jari dan keliling",
+    "prompt": "Diberikan segitiga $ABC$ dengan panjang jari-jari lingkaran dalam $r$ dan lingkaran luar $R$ dengan sifat $R\\cdot r=\\frac{23}{7}$. Diketahui luas dan keliling dari segitiga $ABC$ berturut-turut $\\sqrt{42}$ dan 14. Jika $\\kappa$ merupakan panjang sisi terpanjang segitiga $ABC$, maka nilai dari $\\lfloor\\kappa\\rfloor$ adalah . . .",
+    "source": {
+      "kind": "competition",
+      "label": "LMNas 34 UGM 2023 — SMP, Semifinal, Bagian III, Nomor 17",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "stage": "LMNas UGM Semifinal",
+      "number": "Nomor 17",
+      "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf"
+    }
+  },
+  {
+    "id": "lmnas-ugm-smp-2023-semifinal-18",
+    "level": "SMP",
+    "topic": "Teori Bilangan",
+    "difficulty": 5,
+    "title": "Pembalikan digit pada kelipatan sembilan",
+    "prompt": "Jika\n\n$$\\overline{p_{2023}p_{2022}\\ldots p_3p_2p_1}=9\\cdot\\overline{p_1p_2p_3\\ldots p_{2022}p_{2023}}$$\n\nuntuk suatu bilangan bulat $0\\leq p_1,p_2,\\ldots,p_{2023}\\leq 9$ dengan $p_1\\ne 0$ dan $p_{2023}\\ne 0$, maka selisih dari $\\overline{p_1p_2p_3p_4p_5p_6}$ dan $\\overline{p_{2018}p_{2019}p_{2020}p_{2021}p_{2022}p_{2023}}$ adalah . . .",
+    "source": {
+      "kind": "competition",
+      "label": "LMNas 34 UGM 2023 — SMP, Semifinal, Bagian III, Nomor 18",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "stage": "LMNas UGM Semifinal",
+      "number": "Nomor 18",
+      "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf"
+    }
+  },
+  {
+    "id": "lmnas-ugm-smp-2023-semifinal-19",
+    "level": "SMP",
+    "topic": "Kombinatorika",
+    "difficulty": 4,
+    "title": "Talibusur tanpa perpotongan",
+    "prompt": "Misalkan 2023 titik berbeda ditempatkan pada keliling suatu lingkaran dan akan dicat dengan salah satu dari warna merah atau putih. Akan dibentuk sejumlah talibusur berbeda yang menghubungkan 2 titik yang berlainan warna sedemikian sehingga tidak ada 2 talibusur yang berpotongan didalam lingkaran tersebut. Banyak maksimum talibusur yang dapat dibentuk adalah . . .",
+    "source": {
+      "kind": "competition",
+      "label": "LMNas 34 UGM 2023 — SMP, Semifinal, Bagian III, Nomor 19",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "stage": "LMNas UGM Semifinal",
+      "number": "Nomor 19",
+      "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf"
+    }
+  },
+  {
+    "id": "lmnas-ugm-smp-2023-semifinal-20",
+    "level": "SMP",
+    "topic": "Geometri",
+    "difficulty": 5,
+    "title": "Parabola dan lingkaran singgung",
+    "prompt": "Misalkan\n\n• $\\Gamma$ adalah parabola dengan persamaan $y=ax^2-23$ untuk suatu bilangan riil $a>\\frac{1}{23}$.\n• $\\Gamma'$ adalah lingkaran yang berpusat di titik asal dan menyinggung $\\Gamma$ tepat di 2 titik.\n• $\\overline{\\Gamma}$ adalah lingkaran yang menyinggung $\\Gamma$ dan $\\Gamma'$, masing-masing tepat di 1 titik.\n• $\\Gamma^*$ adalah lingkaran terbesar yang berada didalam $\\Gamma$ dan menyinggung $\\Gamma$ tepat pada titik puncaknya.\n\nDiketahui bahwa perbandingan antara jarak titik asal ke titik pusat $\\overline{\\Gamma}$ dan jarak titik asal ke puncak $\\Gamma$ adalah $\\frac{9}{10}$. Diketahui pula bahwa perbandingan antara jarak titik asal ke titik pusat $\\Gamma^*$ dan jarak titik asal ke puncak $\\Gamma$ dapat dinyatakan dengan $\\frac{p}{q}$ untuk suatu bilangan asli $p$ dan $q$ yang relatif prima. Nilai dari $p+q$ adalah . . .",
+    "source": {
+      "kind": "competition",
+      "label": "LMNas 34 UGM 2023 — SMP, Semifinal, Bagian III, Nomor 20",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "stage": "LMNas UGM Semifinal",
+      "number": "Nomor 20",
+      "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf"
+    }
+  },
+  {
     "id": "lmnas-ugm-sma-2018-pg01",
     "level": "SMA",
     "topic": "Aljabar",
@@ -13583,6 +13923,24 @@ export const competitionProblems: CompetitionProblem[] = [
     }
   },
   {
+    "id": "ktom-2018-sep-a-16",
+    "level": "SMA",
+    "topic": "Kombinatorika",
+    "difficulty": 5,
+    "title": "Langkah DRS pada kisi segienam",
+    "prompt": "Sebanyak $6\\times 2018^2$ segitiga sama sisi identik dengan panjang sisi $1$ satuan disusun sedemikian rupa sehingga membentuk segienam beraturan yang berpusat di titik $O$ dengan panjang sisi $2018$ satuan, seperti gambar yang tercantum di bawah. Misalkan $V_i$, untuk $i=1,2,\\ldots,2018$, adalah himpunan seluruh titik sudut pada segienam beraturan yang berpusat di titik $O$ dengan panjang sisi $i$ satuan. Selanjutnya, definisikan sebuah $DRS$ sebagai perpindahan dari salah satu titik di $V_i$ ke salah satu titik di $V_{i-1}$, dimana keduanya saling terhubung dengan sebuah sisi segitiga untuk $i=1,2,\\ldots,2018$. Vettel yang berada di luar segienam paling besar tersebut memilih salah satu titik di $V_{2018}$, lalu dari titik tersebut akan melangkah menuju ke salah satu titik di $V_{1009}$ sebanyak tepat $1009$ langkah. Jika $R$ adalah banyaknya kemungkinan langkah yang dapat dilakukan Vettel, tentukan dua digit terakhir dari $R$.\n\n[[FIGURE]]",
+    "source": {
+      "kind": "competition",
+      "label": "KTOM 2018 — September, Bagian A, Nomor 16",
+      "competition": "KTOM",
+      "year": 2018,
+      "stage": "Kontes September",
+      "number": "Bagian A, Nomor 16",
+      "url": "https://www.ktom-tomi.or.id/",
+      "note": "User-supplied KTOM ZIP: KTOM SEPTEMBER 2018.pdf, PDF page 6. URL is organizer homepage."
+    }
+  },
+  {
     "id": "ktom-2018-sep-b-01",
     "level": "SMA",
     "topic": "Aljabar",
@@ -13940,6 +14298,24 @@ export const competitionProblems: CompetitionProblem[] = [
       "number": "Bagian A, Nomor 16",
       "url": "https://www.ktom-tomi.or.id/",
       "note": "User-supplied KTOM ZIP: KTOM OKTOBER 2018.pdf, PDF page 5. URL is organizer homepage."
+    }
+  },
+  {
+    "id": "ktom-2018-oct-b-01",
+    "level": "SMA",
+    "topic": "Kombinatorika",
+    "difficulty": 3,
+    "title": "Dua koin dalam diagram Venn",
+    "prompt": "Misalkan terdapat tiga lingkaran $A,B,C$ yang beririsan seperti pada gambar di bawah ini membentuk 7 daerah. Dua buah koin akan diletakkan kedalam 1 dari 7 daerah tersebut sehingga tidak ada 2 koin yang berada di daerah yang sama.\n\n[[FIGURE]]\n\n(a) Buktikan bahwa banyaknya lingkaran yang tidak mengandung koin tidak lebih dari 1.\n\n(b) Jika terdapat tepat 1 lingkaran yang tidak mengandung koin, buktikan bahwa salah satu dari 2 lingkaran lainnya memiliki tepat 1 koin.\n\n(c) Jika tidak ada lingkaran yang tidak mengandung koin, misalkan $|A|,|B|,|C|$ menyatakan banyaknya koin yang terletak di dalam lingkaran $A,B,C$ berturut-turut.\n\n    (i) Buktikan bahwa $|A|+|B|+|C|\\le 5$.\n\n    (ii) Jika tidak terdapat lingkaran yang mengandung tepat 1 koin, buktikan bahwa $|A|+|B|+|C|\\ge 6$.\n\n(d) Buktikan bahwa selalu terdapat setidaknya 1 lingkaran yang mengandung tepat 1 koin.",
+    "source": {
+      "kind": "competition",
+      "label": "KTOM 2018 — Oktober, Bagian B, Nomor 1",
+      "competition": "KTOM",
+      "year": 2018,
+      "stage": "Kontes Oktober",
+      "number": "Bagian B, Nomor 1",
+      "url": "https://www.ktom-tomi.or.id/",
+      "note": "User-supplied KTOM ZIP: KTOM OKTOBER 2018.pdf, PDF page 6. URL is organizer homepage."
     }
   },
   {

@@ -20,6 +20,7 @@ const competitionFullNames: Readonly<Record<string, string>> = {
   "IYMC": "International Youth Math Challenge",
   "IMC": "International Mathematics Competition for University Students",
   "IMSO": "International Mathematics and Science Olympiad",
+  "KTOM": "Kontes Terbuka Olimpiade Matematika",
   "KMNR": "Kompetisi Matematika Nalaria Realistik",
   "LMNas UGM": "Lomba Matematika Nasional Universitas Gadjah Mada",
   "OSN": "Olimpiade Sains Nasional",
@@ -83,7 +84,7 @@ function QuestionBody({prompt,problemId,compact=false}:{prompt:string;problemId?
   {parsed.intro&&<div className="cmp-question-intro"><QuestionProse value={parsed.intro} problemId={problemId} compact={compact}/></div>}
   <ol className="cmp-subquestions" aria-label="Subbagian soal">
    {parsed.parts.map(part=><li key={part.label}>
-    <span className="cmp-subquestion-label" aria-hidden="true">{part.marker}</span><div className="cmp-subquestion-content"><QuestionProse value={part.text} problemId={problemId} compact={compact}/></div>
+    <span className="cmp-subquestion-label" aria-hidden="true">{part.marker}</span><div className="cmp-subquestion-content"><QuestionBody prompt={part.text} problemId={problemId} compact={compact}/></div>
    </li>)}
   </ol>
  </div>;
@@ -1371,6 +1372,8 @@ const geometryFigures: Readonly<Record<string, {alt:string; width:number; captio
  "iymc-2021-qr-e":{alt:"Right triangle with an interior line parallel to side z, lower segment x, upper segment y and angle alpha.",width:340},
  "iymc-2024-qr-e":{alt:"Two equal squares, one rotated 45 degrees with its left vertex at the center of the upright square. The nonoverlapping part of the rotated square is gray.",width:250},
  "imo-2023-05":{alt:"Japanese triangle of six rows, with one red circle per row and a path visiting two red circles.",width:220},
+ "ktom-2018-sep-a-16":{alt:"Segienam dari segitiga sama sisi dengan pusat O, dikelilingi deretan titik dan potongan kisi segitiga.",width:456},
+ "ktom-2018-oct-b-01":{alt:"Tiga lingkaran beririsan membentuk tujuh daerah. Lingkaran A berada di atas B dan C.",width:240},
 };
 function GeometryFigure({id,compact=false}:{id:string;compact?:boolean}){
  const figure=geometryFigures[id];
@@ -1391,6 +1394,29 @@ function ProblemCard({p,kind="list"}:{p:CompetitionProblem;kind?:"list"|"daily"|
    <div className="cmp-problem-foot"><span>{kind!=="daily"&&<>{p.level}<span className="cmp-meta-dot">·</span></>}{shortSource(p)}</span><Link className="cmp-link-text" href={link(p)}>Lihat soal <span aria-hidden="true">→</span></Link></div>
   </div>
  </article>;
+}
+
+const resultsPerPage=30;
+type CompetitionGroup={name:string;items:CompetitionProblem[]};
+
+function CatalogResults({groups,count,level,onReset}:{groups:CompetitionGroup[];count:number;level:string;onReset:()=>void}){
+ const [visibleCount,setVisibleCount]=useState(resultsPerPage);
+ const nextCount=Math.min(resultsPerPage,count-visibleCount);
+ let remaining=visibleCount;
+ return <div className="cmp-results">
+  <div className="cmp-result-head"><h2>{level==="Semua"?"Semua soal":levelMeta[level as Level].title}</h2><span role="status">{count} soal ditemukan</span></div>
+  {groups.map(group=>{
+   if(remaining<=0)return null;
+   const items=group.items.slice(0,remaining);
+   remaining-=items.length;
+   return <section className="cmp-contest-group" key={group.name}>
+    <div className="cmp-contest-heading"><h3 style={{minWidth:0,overflowWrap:"break-word"}}>{competitionHeading(group.name)}</h3><span style={{flexShrink:0,whiteSpace:"nowrap"}}>{group.items.length} soal</span></div>
+    <div className="cmp-problem-list">{items.map(p=><ProblemCard p={p} key={p.id}/>)}</div>
+   </section>;
+  })}
+  {nextCount>0&&<div className="cmp-back"><button className="cmp-button cmp-secondary" type="button" onClick={()=>setVisibleCount(visibleCount+nextCount)}>Tampilkan {nextCount} soal lagi</button></div>}
+  {!count&&<div className="cmp-empty"><h2>Belum ada soal sesuai filter</h2><p>Coba ubah jenjang, sumber, atau kata kunci.</p><button type="button" className="cmp-button cmp-secondary" onClick={onReset}>Atur ulang filter</button></div>}
+ </div>;
 }
 
 export function CompetitionCatalog({fixedLevel}:{fixedLevel?:Level}={}){
@@ -1424,12 +1450,7 @@ export function CompetitionCatalog({fixedLevel}:{fixedLevel?:Level}={}){
      <label>Sumber<select value={source} onChange={e=>setSource(e.target.value)}><option>Semua</option><option value="original">DMath Learning Proposed</option><option value="competition">Soal kompetisi</option></select></label>
     </div>
    </aside>
-   <div className="cmp-results">
-
-    <div className="cmp-result-head"><h2>{level==="Semua"?"Semua soal":levelMeta[level as Level].title}</h2><span role="status">{filtered.length} soal ditemukan</span></div>
-    {groups.map(g=><section className="cmp-contest-group" key={g.name}><div className="cmp-contest-heading"><h3 style={{minWidth:0,overflowWrap:"break-word"}}>{competitionHeading(g.name)}</h3><span style={{flexShrink:0,whiteSpace:"nowrap"}}>{g.items.length} soal</span></div><div className="cmp-problem-list">{g.items.map(p=><ProblemCard p={p} key={p.id}/>)}</div></section>)}
-    {!filtered.length&&<div className="cmp-empty"><h2>Belum ada soal sesuai filter</h2><p>Coba ubah jenjang, sumber, atau kata kunci.</p><button type="button" className="cmp-button cmp-secondary" onClick={reset}>Atur ulang filter</button></div>}
-   </div>
+   <CatalogResults key={JSON.stringify([level,query,topic,diff,source,year,contest,stage])} groups={groups} count={filtered.length} level={level} onReset={reset}/>
   </div>
  </div>;
 }
@@ -1450,9 +1471,12 @@ export function CompetitionProblemDetail({problem:p}:{problem:CompetitionProblem
 
 function dateParts(){const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Jakarta",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date());const part=(t:string)=>parts.find(x=>x.type===t)?.value||"";return part("year")+"-"+part("month")+"-"+part("day");}
 export function ProblemOfDay({compact=false,fixedLevel}:{compact?:boolean;fixedLevel?:Level}={}){
- const [selectedDate,setDate]=useState(""),[today,setToday]=useState("");const date=selectedDate||today;
+ const [selectedDate,setDate]=useState(""),[today,setToday]=useState("");
  useEffect(()=>{const update=()=>setToday(dateParts());update();const timer=window.setInterval(update,60000);return()=>window.clearInterval(timer);},[]);
  const dates=dailyDates.filter(d=>d<=today);
+ const latestDate=dates.at(-1);
+ const date=selectedDate||latestDate||today;
+ const showingLatest=date===latestDate&&date<today;
  const visibleLevels=fixedLevel?[fixedLevel]:levels;
  const record=dailySchedule[date];
  const daily=date&&date<=today&&record?visibleLevels.flatMap(l=>{const p=competitionProblems.find(x=>x.id===record[l]&&x.level===l);return p?[p]:[];}):[];
@@ -1462,6 +1486,6 @@ export function ProblemOfDay({compact=false,fixedLevel}:{compact?:boolean;fixedL
  return <section className={compact?"cmp-potd-compact":"cmp-page container cmp-potd"}>
   <header className={compact?"cmp-section-heading":"cmp-page-head"}><div><span className="cmp-kicker">{fixedLevel?levelTitle(fixedLevel):"SOAL HARIAN"}</span>{compact?<h2>Soal Harian</h2>:<h1>Soal Harian</h1>}<p>{fixedLevel?"Soal harian "+levelTitle(fixedLevel)+".":"Satu soal per jenjang pada setiap tanggal yang terjadwal."}</p></div>{compact&&<Link className="cmp-link-text" href="/problem-of-the-day/">Lihat arsip harian →</Link>}</header>
   {fixedLevel&&<nav className="cmp-level-section-nav" aria-label="Menu jenjang"><Link href={levelHref(fixedLevel)}>Kumpulan Soal</Link><span aria-current="page">Soal Harian</span></nav>}
-  {date?<><div className="cmp-date-bar"><div className="cmp-potd-date"><span className="cmp-date-mark" aria-hidden="true"/><span>{displayDate}</span><small>WIB</small></div>{!compact&&<div className="cmp-date-controls"><button type="button" className="cmp-button cmp-secondary" aria-label="Hari sebelumnya" disabled={!previous} onClick={()=>{if(previous)setDate(previous);}}>←</button><select aria-label="Tanggal soal" value={date} onChange={e=>setDate(e.target.value)}>{!dates.includes(date)&&<option value={date}>{date} — belum tersedia</option>}{dates.slice().reverse().map(d=><option key={d} value={d}>{d}</option>)}</select><button type="button" className="cmp-button cmp-secondary" aria-label="Hari berikutnya" disabled={!next} onClick={()=>{if(next)setDate(next);}}>→</button><button type="button" className="cmp-text-button" onClick={()=>setDate("")}>Hari ini</button></div>}</div>{daily.length?<div className={"cmp-daily-grid"+(fixedLevel?" cmp-daily-single":"")}>{daily.map(p=><ProblemCard key={p.id} p={p} kind="daily"/>)}</div>:<div className="cmp-empty"><h2>Belum ada soal untuk tanggal ini</h2><p>Soal baru belum dijadwalkan. Soal sebelumnya tetap tersedia di arsip.</p>{compact&&<Link className="cmp-link-text" href="/problem-of-the-day/">Buka arsip →</Link>}</div>}</>:<div className="cmp-empty" role="status">Memuat pilihan soal harian…</div>}
+  {date?<><div className="cmp-date-bar"><div className="cmp-potd-date"><span className="cmp-date-mark" aria-hidden="true"/><span>{displayDate}</span><small>{showingLatest?"Terakhir terbit":"WIB"}</small></div>{!compact&&<div className="cmp-date-controls"><button type="button" className="cmp-button cmp-secondary" aria-label="Hari sebelumnya" disabled={!previous} onClick={()=>{if(previous)setDate(previous);}}>←</button><select aria-label="Tanggal soal" value={date} onChange={e=>setDate(e.target.value)}>{!dates.includes(date)&&<option value={date}>{date} — belum tersedia</option>}{dates.slice().reverse().map(d=><option key={d} value={d}>{d}</option>)}</select><button type="button" className="cmp-button cmp-secondary" aria-label="Hari berikutnya" disabled={!next} onClick={()=>{if(next)setDate(next);}}>→</button><button type="button" className="cmp-text-button" onClick={()=>setDate(today)}>Hari ini</button></div>}</div>{daily.length?<div className={"cmp-daily-grid"+(fixedLevel?" cmp-daily-single":"")}>{daily.map(p=><ProblemCard key={p.id} p={p} kind="daily"/>)}</div>:<div className="cmp-empty"><h2>Belum ada soal untuk tanggal ini</h2><p>Soal baru belum dijadwalkan. Soal sebelumnya tetap tersedia di arsip.</p>{compact&&<Link className="cmp-link-text" href="/problem-of-the-day/">Buka arsip →</Link>}</div>}</>:<div className="cmp-empty" role="status">Memuat pilihan soal harian…</div>}
  </section>;
 }

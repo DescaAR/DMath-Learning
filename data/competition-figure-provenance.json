@@ -209,6 +209,20 @@
       "url": "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026Euclid%28E%29FINAL.pdf",
       "basis": "Redrawn from official PDF page 4, question 8; source labels and lines retained; schematic not to scale; CC BY-NC 4.0.",
       "page": 4
+    },
+    "ktom-2018-sep-a-16": {
+      "localSource": "KTOM/KTOM SEPTEMBER 2018.pdf",
+      "page": 6,
+      "sha256": "5db0c58caf23b3f99eb5b6e10c856b58edc65cb5c59b64873ffa77748e966c55",
+      "basis": "Recreated the central triangular lattice, center O, surrounding dots, and outer triangle fragments from the diagram on PDF page 6 (printed page 5).",
+      "format": "native-svg"
+    },
+    "ktom-2018-oct-b-01": {
+      "localSource": "KTOM/KTOM OKTOBER 2018.pdf",
+      "page": 6,
+      "sha256": "7465644e7a4ae3e13179a4b1a5dbcae8fe9f3cef3f27f9a58f8bcfb36bddd683",
+      "basis": "Recreated the three overlapping circles and labels A, B, C from PDF page 6 (printed page 5).",
+      "format": "native-svg"
     }
   },
   "table": {

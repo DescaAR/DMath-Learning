@@ -123,12 +123,14 @@ for(const m of figureBlock[1].matchAll(/"([a-z0-9-]+)"\s*:/g)){
  const svg=read("public/figures/competition/"+id+".svg");
  assert.match(svg,/<svg\b/);
  const evidence=visualPolicy.figures[id];
- assert.ok(fs.existsSync("figures/competition/"+id+".tex")||(evidence?.format==="native-svg"&&evidence.localSource&&evidence.page&&sourceAudit.records[id]?.comparison?.localSource===evidence.localSource),"Missing editable figure source "+id);
+ const record=sourceAudit.records[id];
+ const localFigure=evidence?.format==="native-svg"&&evidence.localSource&&evidence.page&&record?.comparison?.localSource===evidence.localSource;
+ assert.ok(fs.existsSync("figures/competition/"+id+".tex")||localFigure,"Missing editable figure source "+id);
+ assert.ok(evidence?.basis.trim()&&(evidence.url?.startsWith("https://")||(localFigure&&(record.status==="pending_comparison"||evidence.sha256===record.comparison.sha256&&/^[0-9a-f]{64}$/.test(evidence.sha256)))),id+" lacks source verification");
  figureCount++;
 }
 const displayedFigureIds=[...figureBlock[1].matchAll(/"([a-z0-9-]+)"\s*:/g)].map(m=>m[1]).sort();
 assert.deepEqual(displayedFigureIds,Object.keys(visualPolicy.figures).sort(),"Every displayed illustration must have question-source provenance");
-for(const id of displayedFigureIds){const entry=visualPolicy.figures[id];assert.ok(entry.basis.trim()&&(entry.url?.startsWith("https://")||(entry.format==="native-svg"&&entry.localSource&&entry.page&&sourceAudit.records[id]?.status==="pending_comparison"&&sourceAudit.records[id]?.comparison?.localSource===entry.localSource)),id+" lacks source verification");}
 for(const id of visualPolicy.excluded)assert.ok(!displayedFigureIds.includes(id),"Supplementary illustration is not allowed: "+id);
 assert.equal(figureCount,displayedFigureIds.length);
 assert.ok(competitionProblems.some(p=>p.id==="ksn-smp-2021-07"));
@@ -179,7 +181,29 @@ for(const year of [2019,2026]){
 // Source fidelity is separate from completeness, math syntax, and layout checks.
 const fidelity=JSON.parse(read("data/competition-source-audit.json"));
 assert.deepEqual(Object.keys(fidelity.records).sort(),competitionProblems.map(p=>p.id).sort(),"Every problem needs a source audit record");
-for(const p of competitionProblems){const r=fidelity.records[p.id];assert.equal(r.sourceUrl,p.source.url??null,p.id+" source URL changed; update audit record");assert.ok(["original","exact_verified","wording_differs","pending_comparison"].includes(r.status));assert.equal(r.status==="original",p.source.kind==="original");if(r.status==="exact_verified"||r.status==="wording_differs"){assert.ok(r.comparison?.url&&r.comparison?.page&&r.comparison?.date,p.id+" missing direct comparison evidence");}}
+for(const p of competitionProblems){
+ const r=fidelity.records[p.id];
+ assert.equal(r.sourceUrl,p.source.url??null,p.id+" source URL changed; update audit record");
+ assert.ok(["original","exact_verified","wording_differs","pending_comparison"].includes(r.status));
+ assert.equal(r.status==="original",p.source.kind==="original");
+ if(r.status==="exact_verified"||r.status==="wording_differs"){
+  const comparison=r.comparison;
+  const directSource=comparison?.url?.startsWith("https://")||(comparison?.localSource&&/^[0-9a-f]{64}$/.test(comparison.sha256));
+  assert.ok(directSource&&comparison.page&&comparison.date,p.id+" missing direct comparison evidence");
+ }
+}
+
+for(const stage of ["Kontes September","Kontes Oktober"]){
+ const actual=competitionProblems.filter(p=>p.source.competition==="KTOM"&&p.source.year===2018&&p.source.stage===stage);
+ const expected=[...Array.from({length:16},(_,i)=>"Bagian A, Nomor "+(i+1)),...Array.from({length:4},(_,i)=>"Bagian B, Nomor "+(i+1))];
+ assert.deepEqual(actual.map(p=>p.source.number).sort(),expected.sort(),stage+" must contain every question once");
+}
+const octDiagramProblem=competitionProblems.find(p=>p.id==="ktom-2018-oct-b-01");
+const octParts=splitSubquestions(octDiagramProblem.prompt);
+assert.deepEqual(octParts.parts.map(part=>part.marker),["(a)","(b)","(c)","(d)"]);
+assert.deepEqual(splitSubquestions(octParts.parts[2].text).parts.map(part=>part.marker),["(i)","(ii)"]);
+const lmnasSmp=competitionProblems.filter(p=>p.level==="SMP"&&p.source.competition==="LMNas UGM"&&p.source.year===2023&&p.source.stage==="LMNas UGM Semifinal");
+assert.deepEqual(lmnasSmp.map(p=>p.source.number).sort((a,b)=>a.localeCompare(b,"id",{numeric:true})),Array.from({length:20},(_,i)=>"Nomor "+(i+1)));
 
 const compactExample="Jika $P$ adalah himpunan semua titik yang terletak pada parabola\n\n$$x=y^2-2y+4,$$\n\ntentukan nilai minimal dari fungsi\n\n$$f(x,y)=x^2+y^2-2x-2y+2$$\n\npada $P$.";
 assert.equal(compactCompetitionMath(compactExample),"Jika $P$ adalah himpunan semua titik yang terletak pada parabola $x=y^2-2y+4,$ tentukan nilai minimal dari fungsi $f(x,y)=x^2+y^2-2x-2y+2$ pada $P$.");

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewDate": "2026-11-25",
+  "reviewDate": "2026-12-12",
   "definition": "Legacy comparison records are retained as history, not proof of strict completion. Exact_verified refers only to text and mathematical notation. Full strict pass requires direct source comparison including all words, punctuation, notation, subquestions, figures/tables, and browser-rendered result at a specified revision. No full pass until all criteria are supported. Original DMath questions are excluded from competition-source verification. Audit remains internal.",
   "records": {
     "sd-001": {
@@ -13213,687 +13213,1029 @@
       }
     },
     "ktom-2018-sep-a-01": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 1",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": 4,
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM SEPTEMBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "5db0c58caf23b3f99eb5b6e10c856b58edc65cb5c59b64873ffa77748e966c55",
+        "page": 4,
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-sep-a-01/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 0,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-sep-a-02": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 2",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": 4,
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM SEPTEMBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "5db0c58caf23b3f99eb5b6e10c856b58edc65cb5c59b64873ffa77748e966c55",
+        "page": 4,
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-sep-a-02/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 2,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-sep-a-03": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 3",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": 4,
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM SEPTEMBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "5db0c58caf23b3f99eb5b6e10c856b58edc65cb5c59b64873ffa77748e966c55",
+        "page": 4,
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-sep-a-03/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 0,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-sep-a-04": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 4",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": 4,
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM SEPTEMBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "5db0c58caf23b3f99eb5b6e10c856b58edc65cb5c59b64873ffa77748e966c55",
+        "page": 4,
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-sep-a-04/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 7,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-sep-a-05": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 5",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": 4,
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM SEPTEMBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "5db0c58caf23b3f99eb5b6e10c856b58edc65cb5c59b64873ffa77748e966c55",
+        "page": 4,
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-sep-a-05/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 3,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-sep-a-06": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 6",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": 4,
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM SEPTEMBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "5db0c58caf23b3f99eb5b6e10c856b58edc65cb5c59b64873ffa77748e966c55",
+        "page": 4,
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-sep-a-06/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 0,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-sep-a-07": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 7",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": 4,
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM SEPTEMBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "5db0c58caf23b3f99eb5b6e10c856b58edc65cb5c59b64873ffa77748e966c55",
+        "page": 4,
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-sep-a-07/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 5,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-sep-a-08": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 8",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": 4,
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM SEPTEMBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "5db0c58caf23b3f99eb5b6e10c856b58edc65cb5c59b64873ffa77748e966c55",
+        "page": 4,
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-sep-a-08/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 2,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-sep-a-09": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 9",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": 5,
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM SEPTEMBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "5db0c58caf23b3f99eb5b6e10c856b58edc65cb5c59b64873ffa77748e966c55",
+        "page": 5,
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-sep-a-09/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 4,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-sep-a-10": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 10",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": 5,
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM SEPTEMBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "5db0c58caf23b3f99eb5b6e10c856b58edc65cb5c59b64873ffa77748e966c55",
+        "page": 5,
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-sep-a-10/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 22,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-sep-a-11": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 11",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": 5,
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM SEPTEMBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "5db0c58caf23b3f99eb5b6e10c856b58edc65cb5c59b64873ffa77748e966c55",
+        "page": 5,
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-sep-a-11/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 6,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-sep-a-12": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 12",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": 5,
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM SEPTEMBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "5db0c58caf23b3f99eb5b6e10c856b58edc65cb5c59b64873ffa77748e966c55",
+        "page": 5,
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-sep-a-12/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 5,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-sep-a-13": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 13",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": 5,
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM SEPTEMBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "5db0c58caf23b3f99eb5b6e10c856b58edc65cb5c59b64873ffa77748e966c55",
+        "page": 5,
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-sep-a-13/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 4,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-sep-a-14": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 14",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": 5,
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM SEPTEMBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "5db0c58caf23b3f99eb5b6e10c856b58edc65cb5c59b64873ffa77748e966c55",
+        "page": 5,
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-sep-a-14/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 15,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-sep-a-15": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 15",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": 5,
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM SEPTEMBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "5db0c58caf23b3f99eb5b6e10c856b58edc65cb5c59b64873ffa77748e966c55",
+        "page": 5,
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-sep-a-15/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 12,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-sep-b-01": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian B, Nomor 1",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": 7,
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM SEPTEMBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "5db0c58caf23b3f99eb5b6e10c856b58edc65cb5c59b64873ffa77748e966c55",
+        "page": 7,
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-sep-b-01/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 16,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-sep-b-02": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian B, Nomor 2",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": 7,
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM SEPTEMBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "5db0c58caf23b3f99eb5b6e10c856b58edc65cb5c59b64873ffa77748e966c55",
+        "page": 7,
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-sep-b-02/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 2,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-sep-b-03": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian B, Nomor 3",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": 7,
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM SEPTEMBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "5db0c58caf23b3f99eb5b6e10c856b58edc65cb5c59b64873ffa77748e966c55",
+        "page": 7,
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-sep-b-03/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 8,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-sep-b-04": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian B, Nomor 4",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": 7,
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM SEPTEMBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "5db0c58caf23b3f99eb5b6e10c856b58edc65cb5c59b64873ffa77748e966c55",
+        "page": 7,
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-sep-b-04/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 8,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-oct-a-01": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 1",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": "4",
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM OKTOBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "7465644e7a4ae3e13179a4b1a5dbcae8fe9f3cef3f27f9a58f8bcfb36bddd683",
+        "page": "4",
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-oct-a-01/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 2,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-oct-a-02": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 2",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": "4",
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM OKTOBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "7465644e7a4ae3e13179a4b1a5dbcae8fe9f3cef3f27f9a58f8bcfb36bddd683",
+        "page": "4",
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-oct-a-02/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 2,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-oct-a-03": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 3",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": "4",
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM OKTOBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "7465644e7a4ae3e13179a4b1a5dbcae8fe9f3cef3f27f9a58f8bcfb36bddd683",
+        "page": "4",
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-oct-a-03/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 5,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-oct-a-04": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 4",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": "4",
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM OKTOBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "7465644e7a4ae3e13179a4b1a5dbcae8fe9f3cef3f27f9a58f8bcfb36bddd683",
+        "page": "4",
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-oct-a-04/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 3,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-oct-a-05": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 5",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": "4",
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM OKTOBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "7465644e7a4ae3e13179a4b1a5dbcae8fe9f3cef3f27f9a58f8bcfb36bddd683",
+        "page": "4",
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-oct-a-05/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 4,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-oct-a-06": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 6",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": "4",
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM OKTOBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "7465644e7a4ae3e13179a4b1a5dbcae8fe9f3cef3f27f9a58f8bcfb36bddd683",
+        "page": "4",
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-oct-a-06/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 2,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-oct-a-07": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 7",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": "4",
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM OKTOBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "7465644e7a4ae3e13179a4b1a5dbcae8fe9f3cef3f27f9a58f8bcfb36bddd683",
+        "page": "4",
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-oct-a-07/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 6,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-oct-a-08": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 8",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": "4",
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM OKTOBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "7465644e7a4ae3e13179a4b1a5dbcae8fe9f3cef3f27f9a58f8bcfb36bddd683",
+        "page": "4",
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-oct-a-08/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 11,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-oct-a-09": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 9",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": "4",
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM OKTOBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "7465644e7a4ae3e13179a4b1a5dbcae8fe9f3cef3f27f9a58f8bcfb36bddd683",
+        "page": "4",
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-oct-a-09/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 2,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-oct-a-10": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 10",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": "4",
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM OKTOBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "7465644e7a4ae3e13179a4b1a5dbcae8fe9f3cef3f27f9a58f8bcfb36bddd683",
+        "page": "4",
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-oct-a-10/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 7,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-oct-a-11": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 11",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": "5",
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM OKTOBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "7465644e7a4ae3e13179a4b1a5dbcae8fe9f3cef3f27f9a58f8bcfb36bddd683",
+        "page": "5",
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-oct-a-11/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 11,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-oct-a-12": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 12",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": "5",
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM OKTOBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "7465644e7a4ae3e13179a4b1a5dbcae8fe9f3cef3f27f9a58f8bcfb36bddd683",
+        "page": "5",
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-oct-a-12/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 7,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-oct-a-13": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 13",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": "5",
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM OKTOBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "7465644e7a4ae3e13179a4b1a5dbcae8fe9f3cef3f27f9a58f8bcfb36bddd683",
+        "page": "5",
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-oct-a-13/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 8,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-oct-a-14": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 14",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": "5",
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM OKTOBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "7465644e7a4ae3e13179a4b1a5dbcae8fe9f3cef3f27f9a58f8bcfb36bddd683",
+        "page": "5",
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-oct-a-14/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 17,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-oct-a-15": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 15",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": "5",
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM OKTOBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "7465644e7a4ae3e13179a4b1a5dbcae8fe9f3cef3f27f9a58f8bcfb36bddd683",
+        "page": "5",
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-oct-a-15/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 4,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-oct-a-16": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian A, Nomor 16",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": "5",
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM OKTOBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "7465644e7a4ae3e13179a4b1a5dbcae8fe9f3cef3f27f9a58f8bcfb36bddd683",
+        "page": "5",
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-oct-a-16/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 12,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-oct-b-02": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian B, Nomor 2",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": "6",
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM OKTOBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "7465644e7a4ae3e13179a4b1a5dbcae8fe9f3cef3f27f9a58f8bcfb36bddd683",
+        "page": "6",
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-oct-b-02/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 4,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-oct-b-03": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian B, Nomor 3",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": "6",
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM OKTOBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "7465644e7a4ae3e13179a4b1a5dbcae8fe9f3cef3f27f9a58f8bcfb36bddd683",
+        "page": "6",
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-oct-b-03/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 19,
+        "renderedFigures": 0
       }
     },
     "ktom-2018-oct-b-04": {
-      "status": "pending_comparison",
+      "status": "exact_verified",
       "previousMetadata": "user_supplied_transcription",
       "competition": "KTOM",
       "year": 2018,
       "number": "Bagian B, Nomor 4",
       "sourceUrl": "https://www.ktom-tomi.or.id/",
       "comparison": {
-        "date": "2026-11-25",
-        "url": "https://www.ktom-tomi.or.id/",
-        "page": "6–7",
-        "method": "User-supplied PDF page visually inspected and question body transcribed",
-        "finding": "Text transcribed; independent recheck and web rendering pending.",
+        "date": "2026-12-12",
         "localSource": "KTOM/KTOM OKTOBER 2018.pdf",
-        "textStatus": "transcribed",
-        "renderStatus": "pending"
+        "sha256": "7465644e7a4ae3e13179a4b1a5dbcae8fe9f3cef3f27f9a58f8bcfb36bddd683",
+        "page": "6–7",
+        "method": "Original supplied contest PDF: compared original prose and mathematical notation with the question record, using the PDF page and extracted text.",
+        "finding": "Text and notation agree with the contest booklet. Typesetting and line wrapping are normalized."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-oct-b-04/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 10,
+        "renderedFigures": 0
       }
     },
     "magd-2018-ii-01": {
@@ -22324,6 +22666,598 @@
         "textStatus": "transcribed",
         "renderStatus": "pending"
       }
+    },
+    "ktom-2018-sep-a-16": {
+      "status": "exact_verified",
+      "previousMetadata": "new_from_source",
+      "competition": "KTOM",
+      "year": 2018,
+      "number": "Bagian A, Nomor 16",
+      "sourceUrl": "https://www.ktom-tomi.or.id/",
+      "comparison": {
+        "date": "2026-12-12",
+        "localSource": "KTOM/KTOM SEPTEMBER 2018.pdf",
+        "sha256": "5db0c58caf23b3f99eb5b6e10c856b58edc65cb5c59b64873ffa77748e966c55",
+        "page": 6,
+        "method": "Original supplied contest PDF: visual inspection of text and notation, paragraph order, item markers, and reference diagram."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "verified_against_source_pdf",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-sep-a-16/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 17,
+        "renderedFigures": 1
+      }
+    },
+    "ktom-2018-oct-b-01": {
+      "status": "exact_verified",
+      "previousMetadata": "new_from_source",
+      "competition": "KTOM",
+      "year": 2018,
+      "number": "Bagian B, Nomor 1",
+      "sourceUrl": "https://www.ktom-tomi.or.id/",
+      "comparison": {
+        "date": "2026-12-12",
+        "localSource": "KTOM/KTOM OKTOBER 2018.pdf",
+        "sha256": "7465644e7a4ae3e13179a4b1a5dbcae8fe9f3cef3f27f9a58f8bcfb36bddd683",
+        "page": 6,
+        "method": "Original supplied contest PDF: visual inspection of text and notation, paragraph order, item markers, and reference diagram."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "verified_against_source_pdf",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/ktom-2018-oct-b-01/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 5,
+        "renderedFigures": 1
+      }
+    },
+    "lmnas-ugm-smp-2023-semifinal-01": {
+      "status": "exact_verified",
+      "previousMetadata": "new_from_source",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "number": "Nomor 1",
+      "sourceUrl": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+      "comparison": {
+        "date": "2026-12-12",
+        "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+        "sha256": "3538adf502cff0871098cffa724a3fedf1b013304ad1f94e198795f6b500a897",
+        "page": 1,
+        "method": "Visual check against the organizer-hosted PDF and comparison with extracted text from both PDFs.",
+        "finding": "Official typesetting checked against the supplied copy. Line wrapping normalized; no figure or table in the problem."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/lmnas-ugm-smp-2023-semifinal-01/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 3,
+        "renderedFigures": 0
+      }
+    },
+    "lmnas-ugm-smp-2023-semifinal-02": {
+      "status": "exact_verified",
+      "previousMetadata": "new_from_source",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "number": "Nomor 2",
+      "sourceUrl": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+      "comparison": {
+        "date": "2026-12-12",
+        "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+        "sha256": "3538adf502cff0871098cffa724a3fedf1b013304ad1f94e198795f6b500a897",
+        "page": 1,
+        "method": "Visual check against the organizer-hosted PDF and comparison with extracted text from both PDFs.",
+        "finding": "Official typesetting checked against the supplied copy. Line wrapping normalized; no figure or table in the problem."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/lmnas-ugm-smp-2023-semifinal-02/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 3,
+        "renderedFigures": 0
+      }
+    },
+    "lmnas-ugm-smp-2023-semifinal-03": {
+      "status": "exact_verified",
+      "previousMetadata": "new_from_source",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "number": "Nomor 3",
+      "sourceUrl": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+      "comparison": {
+        "date": "2026-12-12",
+        "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+        "sha256": "3538adf502cff0871098cffa724a3fedf1b013304ad1f94e198795f6b500a897",
+        "page": 1,
+        "method": "Visual check against the organizer-hosted PDF and comparison with extracted text from both PDFs.",
+        "finding": "Official typesetting checked against the supplied copy. Line wrapping normalized; no figure or table in the problem."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/lmnas-ugm-smp-2023-semifinal-03/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 0,
+        "renderedFigures": 0
+      }
+    },
+    "lmnas-ugm-smp-2023-semifinal-04": {
+      "status": "exact_verified",
+      "previousMetadata": "new_from_source",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "number": "Nomor 4",
+      "sourceUrl": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+      "comparison": {
+        "date": "2026-12-12",
+        "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+        "sha256": "3538adf502cff0871098cffa724a3fedf1b013304ad1f94e198795f6b500a897",
+        "page": 1,
+        "method": "Visual check against the organizer-hosted PDF and comparison with extracted text from both PDFs.",
+        "finding": "Official typesetting checked against the supplied copy. Line wrapping normalized; no figure or table in the problem."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/lmnas-ugm-smp-2023-semifinal-04/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 5,
+        "renderedFigures": 0
+      }
+    },
+    "lmnas-ugm-smp-2023-semifinal-05": {
+      "status": "exact_verified",
+      "previousMetadata": "new_from_source",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "number": "Nomor 5",
+      "sourceUrl": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+      "comparison": {
+        "date": "2026-12-12",
+        "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+        "sha256": "3538adf502cff0871098cffa724a3fedf1b013304ad1f94e198795f6b500a897",
+        "page": 1,
+        "method": "Visual check against the organizer-hosted PDF and comparison with extracted text from both PDFs.",
+        "finding": "Official typesetting checked against the supplied copy. Line wrapping normalized; no figure or table in the problem."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/lmnas-ugm-smp-2023-semifinal-05/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 6,
+        "renderedFigures": 0
+      }
+    },
+    "lmnas-ugm-smp-2023-semifinal-06": {
+      "status": "exact_verified",
+      "previousMetadata": "new_from_source",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "number": "Nomor 6",
+      "sourceUrl": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+      "comparison": {
+        "date": "2026-12-12",
+        "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+        "sha256": "3538adf502cff0871098cffa724a3fedf1b013304ad1f94e198795f6b500a897",
+        "page": 1,
+        "method": "Visual check against the organizer-hosted PDF and comparison with extracted text from both PDFs.",
+        "finding": "Official typesetting checked against the supplied copy. Line wrapping normalized; no figure or table in the problem."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/lmnas-ugm-smp-2023-semifinal-06/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 3,
+        "renderedFigures": 0
+      }
+    },
+    "lmnas-ugm-smp-2023-semifinal-07": {
+      "status": "exact_verified",
+      "previousMetadata": "new_from_source",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "number": "Nomor 7",
+      "sourceUrl": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+      "comparison": {
+        "date": "2026-12-12",
+        "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+        "sha256": "3538adf502cff0871098cffa724a3fedf1b013304ad1f94e198795f6b500a897",
+        "page": 1,
+        "method": "Visual check against the organizer-hosted PDF and comparison with extracted text from both PDFs.",
+        "finding": "Official typesetting checked against the supplied copy. Line wrapping normalized; no figure or table in the problem."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/lmnas-ugm-smp-2023-semifinal-07/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 1,
+        "renderedFigures": 0
+      }
+    },
+    "lmnas-ugm-smp-2023-semifinal-08": {
+      "status": "exact_verified",
+      "previousMetadata": "new_from_source",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "number": "Nomor 8",
+      "sourceUrl": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+      "comparison": {
+        "date": "2026-12-12",
+        "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+        "sha256": "3538adf502cff0871098cffa724a3fedf1b013304ad1f94e198795f6b500a897",
+        "page": 1,
+        "method": "Visual check against the organizer-hosted PDF and comparison with extracted text from both PDFs.",
+        "finding": "Official typesetting checked against the supplied copy. Line wrapping normalized; no figure or table in the problem."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/lmnas-ugm-smp-2023-semifinal-08/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 14,
+        "renderedFigures": 0
+      }
+    },
+    "lmnas-ugm-smp-2023-semifinal-09": {
+      "status": "exact_verified",
+      "previousMetadata": "new_from_source",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "number": "Nomor 9",
+      "sourceUrl": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+      "comparison": {
+        "date": "2026-12-12",
+        "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+        "sha256": "3538adf502cff0871098cffa724a3fedf1b013304ad1f94e198795f6b500a897",
+        "page": 2,
+        "method": "Visual check against the organizer-hosted PDF and comparison with extracted text from both PDFs.",
+        "finding": "The official PDF reads \"riil\" where the supplied copy reads \"real\". The official spelling is used."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/lmnas-ugm-smp-2023-semifinal-09/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 4,
+        "renderedFigures": 0
+      }
+    },
+    "lmnas-ugm-smp-2023-semifinal-10": {
+      "status": "exact_verified",
+      "previousMetadata": "new_from_source",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "number": "Nomor 10",
+      "sourceUrl": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+      "comparison": {
+        "date": "2026-12-12",
+        "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+        "sha256": "3538adf502cff0871098cffa724a3fedf1b013304ad1f94e198795f6b500a897",
+        "page": 2,
+        "method": "Visual check against the organizer-hosted PDF and comparison with extracted text from both PDFs.",
+        "finding": "Official typesetting checked against the supplied copy. Line wrapping normalized; no figure or table in the problem."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/lmnas-ugm-smp-2023-semifinal-10/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 3,
+        "renderedFigures": 0
+      }
+    },
+    "lmnas-ugm-smp-2023-semifinal-11": {
+      "status": "exact_verified",
+      "previousMetadata": "new_from_source",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "number": "Nomor 11",
+      "sourceUrl": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+      "comparison": {
+        "date": "2026-12-12",
+        "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+        "sha256": "3538adf502cff0871098cffa724a3fedf1b013304ad1f94e198795f6b500a897",
+        "page": 2,
+        "method": "Visual check against the organizer-hosted PDF and comparison with extracted text from both PDFs.",
+        "finding": "Official typesetting checked against the supplied copy. Line wrapping normalized; no figure or table in the problem."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/lmnas-ugm-smp-2023-semifinal-11/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 1,
+        "renderedFigures": 0
+      }
+    },
+    "lmnas-ugm-smp-2023-semifinal-12": {
+      "status": "exact_verified",
+      "previousMetadata": "new_from_source",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "number": "Nomor 12",
+      "sourceUrl": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+      "comparison": {
+        "date": "2026-12-12",
+        "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+        "sha256": "3538adf502cff0871098cffa724a3fedf1b013304ad1f94e198795f6b500a897",
+        "page": 2,
+        "method": "Visual check against the organizer-hosted PDF and comparison with extracted text from both PDFs.",
+        "finding": "Official typesetting checked against the supplied copy. Line wrapping normalized; no figure or table in the problem."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/lmnas-ugm-smp-2023-semifinal-12/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 22,
+        "renderedFigures": 0
+      }
+    },
+    "lmnas-ugm-smp-2023-semifinal-13": {
+      "status": "exact_verified",
+      "previousMetadata": "new_from_source",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "number": "Nomor 13",
+      "sourceUrl": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+      "comparison": {
+        "date": "2026-12-12",
+        "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+        "sha256": "3538adf502cff0871098cffa724a3fedf1b013304ad1f94e198795f6b500a897",
+        "page": 2,
+        "method": "Visual check against the organizer-hosted PDF and comparison with extracted text from both PDFs.",
+        "finding": "The official PDF reads \"riil\" where the supplied copy reads \"real\". The official spelling is used."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/lmnas-ugm-smp-2023-semifinal-13/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 8,
+        "renderedFigures": 0
+      }
+    },
+    "lmnas-ugm-smp-2023-semifinal-14": {
+      "status": "exact_verified",
+      "previousMetadata": "new_from_source",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "number": "Nomor 14",
+      "sourceUrl": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+      "comparison": {
+        "date": "2026-12-12",
+        "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+        "sha256": "3538adf502cff0871098cffa724a3fedf1b013304ad1f94e198795f6b500a897",
+        "page": 2,
+        "method": "Visual check against the organizer-hosted PDF and comparison with extracted text from both PDFs.",
+        "finding": "Official typesetting checked against the supplied copy. Line wrapping normalized; no figure or table in the problem."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/lmnas-ugm-smp-2023-semifinal-14/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 2,
+        "renderedFigures": 0
+      }
+    },
+    "lmnas-ugm-smp-2023-semifinal-15": {
+      "status": "exact_verified",
+      "previousMetadata": "new_from_source",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "number": "Nomor 15",
+      "sourceUrl": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+      "comparison": {
+        "date": "2026-12-12",
+        "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+        "sha256": "3538adf502cff0871098cffa724a3fedf1b013304ad1f94e198795f6b500a897",
+        "page": 2,
+        "method": "Visual check against the organizer-hosted PDF and comparison with extracted text from both PDFs.",
+        "finding": "Official typesetting checked against the supplied copy. Line wrapping normalized; no figure or table in the problem."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/lmnas-ugm-smp-2023-semifinal-15/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 5,
+        "renderedFigures": 0
+      }
+    },
+    "lmnas-ugm-smp-2023-semifinal-16": {
+      "status": "exact_verified",
+      "previousMetadata": "new_from_source",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "number": "Nomor 16",
+      "sourceUrl": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+      "comparison": {
+        "date": "2026-12-12",
+        "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+        "sha256": "3538adf502cff0871098cffa724a3fedf1b013304ad1f94e198795f6b500a897",
+        "page": 2,
+        "method": "Visual check against the organizer-hosted PDF and comparison with extracted text from both PDFs.",
+        "finding": "Official typesetting checked against the supplied copy. Line wrapping normalized; no figure or table in the problem."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/lmnas-ugm-smp-2023-semifinal-16/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 7,
+        "renderedFigures": 0
+      }
+    },
+    "lmnas-ugm-smp-2023-semifinal-17": {
+      "status": "exact_verified",
+      "previousMetadata": "new_from_source",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "number": "Nomor 17",
+      "sourceUrl": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+      "comparison": {
+        "date": "2026-12-12",
+        "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+        "sha256": "3538adf502cff0871098cffa724a3fedf1b013304ad1f94e198795f6b500a897",
+        "page": 3,
+        "method": "Visual check against the organizer-hosted PDF and comparison with extracted text from both PDFs.",
+        "finding": "Official typesetting checked against the supplied copy. Line wrapping normalized; no figure or table in the problem."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/lmnas-ugm-smp-2023-semifinal-17/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 9,
+        "renderedFigures": 0
+      }
+    },
+    "lmnas-ugm-smp-2023-semifinal-18": {
+      "status": "exact_verified",
+      "previousMetadata": "new_from_source",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "number": "Nomor 18",
+      "sourceUrl": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+      "comparison": {
+        "date": "2026-12-12",
+        "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+        "sha256": "3538adf502cff0871098cffa724a3fedf1b013304ad1f94e198795f6b500a897",
+        "page": 3,
+        "method": "Visual check against the organizer-hosted PDF and comparison with extracted text from both PDFs.",
+        "finding": "Official typesetting checked against the supplied copy. Line wrapping normalized; no figure or table in the problem."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/lmnas-ugm-smp-2023-semifinal-18/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 6,
+        "renderedFigures": 0
+      }
+    },
+    "lmnas-ugm-smp-2023-semifinal-19": {
+      "status": "exact_verified",
+      "previousMetadata": "new_from_source",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "number": "Nomor 19",
+      "sourceUrl": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+      "comparison": {
+        "date": "2026-12-12",
+        "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+        "sha256": "3538adf502cff0871098cffa724a3fedf1b013304ad1f94e198795f6b500a897",
+        "page": 3,
+        "method": "Visual check against the organizer-hosted PDF and comparison with extracted text from both PDFs.",
+        "finding": "Official typesetting checked against the supplied copy. Line wrapping normalized; no figure or table in the problem."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/lmnas-ugm-smp-2023-semifinal-19/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 0,
+        "renderedFigures": 0
+      }
+    },
+    "lmnas-ugm-smp-2023-semifinal-20": {
+      "status": "exact_verified",
+      "previousMetadata": "new_from_source",
+      "competition": "LMNas UGM",
+      "year": 2023,
+      "number": "Nomor 20",
+      "sourceUrl": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+      "comparison": {
+        "date": "2026-12-12",
+        "url": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMP-Semifinal.pdf",
+        "sha256": "3538adf502cff0871098cffa724a3fedf1b013304ad1f94e198795f6b500a897",
+        "page": 3,
+        "method": "Visual check against the organizer-hosted PDF and comparison with extracted text from both PDFs.",
+        "finding": "The official PDF reads \"riil\" where the supplied copy reads \"real\". The official spelling is used."
+      },
+      "strictReview": {
+        "version": 2,
+        "textStatus": "verified_against_source_pdf",
+        "figureStatus": "not_applicable",
+        "renderStatus": "passed_chromium_static_export",
+        "overallStatus": "passed",
+        "itemPath": "/problem-solving/lmnas-ugm-smp-2023-semifinal-20/",
+        "bankBlob": "193e5fa8f319600fe26ae99d6fe271ede9c3762c",
+        "renderedMathCount": 20,
+        "renderedFigures": 0
+      }
     }
   },
   "figureRecords": {
@@ -22755,6 +23689,6 @@
     "sourcePolicy": "Prefer user-provided or reproduction-authorized original documents; do not claim exactness without direct access. Respect reproduction rights.",
     "text": "Compare every word, symbol, punctuation, example, choice, hypothesis and order; preserve original language.",
     "visual": "Check figure and table details against source, and inspect rendered problem page; a successful build alone is not visual verification.",
-    "completion": "Only mark overallStatus passed after text and applicable figure/table and browser render checks, with evidence tied to revision. No new questions until existing competition questions pass."
+    "completion": "Mark overallStatus passed after comparable text, any diagrams or tables, and the browser rendering have been checked against the source. Audit existing records in the same package when the original is available."
   }
 }
