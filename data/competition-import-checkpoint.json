@@ -107,7 +107,12 @@
     "verifiedHead": "7947584ed944fb5516bde1a946195a45dbc81d68",
     "githubPages": "success for inspected head",
     "runUrl": "https://github.com/DescaAR/DMath-Learning/actions/runs/47505753013",
-    "localBuild": "Passed static export and Chromium check for this batch."
+    "localBuild": "Passed static export and Chromium check for this batch.",
+    "latestObserved": {
+      "head": "51f8117f97ce85abef98212872821d0a9959f380",
+      "githubPages": "success",
+      "runUrl": "https://github.com/DescaAR/DMath-Learning/actions/runs/48988567381"
+    }
   },
   "sourceCandidates": [
     {
@@ -130,7 +135,32 @@
       "status": "inventory complete, strict comparison pending",
       "blocker": "Official index found; reproduction basis unconfirmed",
       "next": "Compare existing numbers 1–10 against official booklets; no duplicate import."
+    },
+    {
+      "source": "https://drive.google.com/file/d/1cKsojcbct7cQvpgAAlFuaqfAfU_v3cWi/view",
+      "scope": "KTOM Januari 2024",
+      "status": "original booklet title and date confirmed by extracted text",
+      "blocker": "PDF extraction loses mathematical layout; strict visual comparison pending",
+      "next": "Compare all 20 existing entries against page images."
+    },
+    {
+      "source": "https://drive.google.com/file/d/1n0edkKQ1RkdSxCK3MEc3ObED6MJUu5Aa/view",
+      "scope": "KTOM November 2018",
+      "status": "source locator recovered",
+      "next": "Compare all 20 existing entries against page images."
+    },
+    {
+      "source": "https://drive.google.com/file/d/1kTO9fSrw60aQvFEE3mn60xtj3KnKJRWL/view",
+      "scope": "KTOM Akhir Tahun 2025 Uraian",
+      "status": "booklet identified by title and date",
+      "next": "Check existing bank coverage and reproduction basis before import."
+    },
+    {
+      "source": "https://drive.google.com/file/d/1oFYVqm51ySFxS29zK7YOp-Ml6p6TVSDN/view",
+      "scope": "KTOM Akhir Tahun 2025 Isian Singkat",
+      "status": "booklet identified by title and date",
+      "next": "Check existing bank coverage and reproduction basis before import."
     }
   ],
-  "lastSourceDiscovery": "2026-12-12"
+  "lastSourceDiscovery": "2026-12-13"
 }
