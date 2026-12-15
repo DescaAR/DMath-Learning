@@ -109,9 +109,9 @@
     "runUrl": "https://github.com/DescaAR/DMath-Learning/actions/runs/47505753013",
     "localBuild": "Passed static export and Chromium check for this batch.",
     "latestObserved": {
-      "head": "51f8117f97ce85abef98212872821d0a9959f380",
+      "head": "cde986f573f3710b38a819d51bdf8d4a078db8c2",
       "githubPages": "success",
-      "runUrl": "https://github.com/DescaAR/DMath-Learning/actions/runs/48988567381"
+      "runUrl": "https://github.com/DescaAR/DMath-Learning/actions/runs/49072527084"
     }
   },
   "sourceCandidates": [
@@ -160,7 +160,36 @@
       "scope": "KTOM Akhir Tahun 2025 Isian Singkat",
       "status": "booklet identified by title and date",
       "next": "Check existing bank coverage and reproduction basis before import."
+    },
+    {
+      "source": "https://lmnas.fmipa.ugm.ac.id/wp-content/uploads/sites/770/2024/09/LMNas34-SMA-Semifinal.pdf",
+      "scope": "LMNas 34 SMA Semifinal 2023",
+      "status": "Organizer PDF located; bank coverage checked against head cde986f573f3710b38a819d51bdf8d4a078db8c2: zero entries for this package",
+      "missing": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "blocker": "Redistribution basis not established; no full-text import or strict audit claimed",
+      "next": "Confirm reproduction basis and compare original PDF pages before import; retain official source link."
     }
   ],
-  "lastSourceDiscovery": "2026-12-13"
+  "lastSourceDiscovery": "2026-12-15"
 }
